@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>trip-bus</title>
+    <!-----------------css link---------------------------->
+    <link rel="stylesheet" href="css/home.css">
+    <!-- ICONS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="logo">🚍 TrustBus</div>
+
+        <nav id="navMenu">
+            <a href="home.html">Home</a>
+            <a href="follow.html">Follow</a>
+            <a href="Buses.html">Buses</a>
+            <a href="Drivers.html">Drivers</a>
+            <a href="Book.html">Book</a>
+        </nav>
+
+        <div class="header-controls">
+    <button id="langBtn">EN</button>
+    <button id="darkBtn">🌙</button>
+
+    <div class="auth-buttons">
+        <button class="sign-in">Sign In</button>
+        <button class="sign-out">Sign Out</button>
+    </div>
+</div>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Book Your Ride Easily</h1>
+            <p>Fast, Safe, and Comfortable Microbus Booking</p>
+            <button id="explore">Explore Now</button>
+        </div>
+    </section>
+
+    <!-- Booking Bar -->
+    <section class="booking-bar">
+        <div class="container">
+            <div class="input-box">
+                <label>From</label>
+                <input type="text" placeholder="Enter starting point">
+            </div>
+            <div class="input-box">
+                <label>To</label>
+                <input type="text" placeholder="Enter destination">
+            </div>
+            <div class="input-box">
+                <label>Date</label>
+                <input title="inp" type="date">
+            </div>
+            <div class="input-box">
+                <label>Passengers</label>
+                <input title="inp" type="number" min="1" value="1">
+            </div>
+            <button class="search-btn">Search</button>
+        </div>
+    </section>
+
+    <!-- Popular Trips -->
+    <section class="popular">
+        <div class="container">
+            <h2>Popular Trips</h2>
+            <div class="trip-cards">
+                <div class="trip">
+                    <h3>Inside Tanta → Tanta</h3>
+                    <p>Price: 5-10 EGP</p>
+                    <button>Book Now</button>
+                </div>
+                <div class="trip">
+                    <h3>El santa → Tanta</h3>
+                    <p>Price: 20 EGP</p>
+                    <button>Book Now</button>
+                </div>
+                <div class="trip">
+                    <h3>Zefta → Tanta</h3>
+                    <p>Price: 23 EGP</p>
+                    <button>Book Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us -->
+    <section class="why">
+        <div class="container">
+            <h2>Why Choose Us?</h2>
+            <div class="why-boxes">
+                <div class="box">✔ Easy Booking</div>
+                <div class="box">✔ Safe Trips</div>
+                <div class="box">✔ 24/7 Support</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>What Our Clients Say</h2>
+            <div class="reviews">
+                <div class="review">
+                    <p>"Great service and fast booking!"</p>
+                    <h4>- Ahmed</h4>
+                </div>
+                <div class="review">
+                    <p>"Very comfortable trip ❤️"</p>
+                    <h4>- Sara</h4>
+                </div>
+                <div class="review">
+                    <p>"Very fast and wonderful ❤️"</p>
+                    <h4>- Nada</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta">
+        <div class="container">
+            <h2>Do you want to Book your ticket?</h2>
+            <button>Book Your Trip Now</button>
+        </div>
+    </section>
+
+    <!------------------------- FOOTER ------------------------->
+    <footer>
+    <div class="container footer-content">
+
+        <!-- 1. About -->
+        <div class="footer-box">
+            <h3>🚍 TrustBus</h3>
+            <p>
+                Your trusted platform for booking microbus trips easily,
+                safely, and comfortably across Egypt.
+            </p>
+
+            <div class="social-icons">
+                <a href="#">🌐</a>
+                <a href="#">📘</a>
+                <a href="#">🐦</a>
+                <a href="#">💼</a>
+            </div>
+        </div>
+
+        <!-- 2. Quick Links -->
+        <div class="footer-box">
+            <h4>Quick Links</h4>
+            <a href="home.html">Home</a>
+            <a href="Book.html">Buses</a>
+            <a href="Drivers.html">Drivers</a>
+            <a href="Book.html">Book</a>
+        </div>
+
+        <!-- 3. Support -->
+        <div class="footer-box">
+            <h4>Support</h4>
+            <a href="#">Help Center</a>
+            <a href="#">FAQs</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Privacy Policy</a>
+        </div>
+
+        <!-- 4. Contact -->
+        <div class="footer-box">
+            <h4>Contact Us</h4>
+            <p>Email: support@trustbus.com</p>
+            <p>Phone: +20 100 000 0000</p>
+            <p>Location: Egypt</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 TrustBus - All Rights Reserved</p>
+    </div>
+</footer>
+
+    <script src="js/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>trust-bus</title>
+    <!-----------------css link---------------------------->
+    <link rel="stylesheet" href="css/Drivers.css">
+    <!-- ICONS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!------header-------->
+    <header>
+        <div class="logo">🚍 TrustBus</div>
+
+        <nav id="navMenu">
+            <a href="home.html">Home</a>
+            <a href="follow.html">Follow</a>
+            <a href="Buses.html">Buses</a>
+            <a href="Drivers.html">Drivers</a>
+            <a href="Book.html">Book</a>
+        </nav>
+
+        <div class="header-controls">
+    <button id="langBtn">EN</button>
+    <button id="darkBtn">🌙</button>
+
+    <div class="auth-buttons">
+        <button class="sign-in">Sign In</button>
+        <button class="sign-out">Sign Out</button>
+    </div>
+</div>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+    </header>
+
+    <!-- SEARCH -->
+<section class="search-bar">
+    <input type="text" id="searchName" placeholder="Driver Name">
+    
+    <select title="sele" id="ratingFilter">
+        <option value="">All Ratings</option>
+        <option value="5">5 Stars</option>
+        <option value="4">4 Stars+</option>
+    </select>
+
+    <select title="sele" id="statusFilter">
+        <option value="">All Status</option>
+        <option value="available">Available</option>
+        <option value="busy">Busy</option>
+    </select>
+
+    <button id="searchBtn">Search</button>
+</section>
+
+<!-- DRIVERS -->
+<section class="drivers">
+<div class="driver-cards">
+
+<div class="card" data-rating="5" data-status="available">
+<img title="img"  src="https://randomuser.me/api/portraits/men/32.jpg">
+<h3>Ahmed Ali</h3>
+<p>Experience: 5 Years</p>
+<div class="rating">⭐⭐⭐⭐⭐</div>
+<span class="status available">Available</span>
+<button class="details">View</button>
+</div>
+
+<div class="card" data-rating="4" data-status="busy">
+<img title="img"  src="https://randomuser.me/api/portraits/men/45.jpg">
+<h3>Mohamed Samy</h3>
+<p>Experience: 3 Years</p>
+<div class="rating">⭐⭐⭐⭐</div>
+<span class="status busy">Busy</span>
+<button class="details">View</button>
+</div>
+
+<div class="card" data-rating="5" data-status="available">
+<img title="img" src="https://randomuser.me/api/portraits/men/55.jpg">
+<h3>Hassan Tarek</h3>
+<p>Experience: 7 Years</p>
+<div class="rating">⭐⭐⭐⭐⭐</div>
+<span class="status available">Available</span>
+<button class="details">View</button>
+</div>
+
+</div>
+</section>
+
+<!-- MODAL -->
+<div class="modal" id="modal">
+<div class="modal-content">
+<span class="close">&times;</span>
+<h2 id="name"></h2>
+<p id="exp"></p>
+<p id="rate"></p>
+<p id="status"></p>
+<button class="book-btn">Book Now</button>
+</div>
+</div>
+
+
+    <!----------------Footer----------------------->
+    <footer>
+    <div class="container footer-content">
+
+        <!-- 1. About -->
+        <div class="footer-box">
+            <h3>🚍 TrustBus</h3>
+            <p>
+                Your trusted platform for booking microbus trips easily,
+                safely, and comfortably across Egypt.
+            </p>
+
+            <div class="social-icons">
+                <a href="#">🌐</a>
+                <a href="#">📘</a>
+                <a href="#">🐦</a>
+                <a href="#">💼</a>
+            </div>
+        </div>
+
+        <!-- 2. Quick Links -->
+        <div class="footer-box">
+            <h4>Quick Links</h4>
+            <a href="home.html">Home</a>
+            <a href="Book.html">Buses</a>
+            <a href="Drivers.html">Drivers</a>
+            <a href="Book.html">Book</a>
+        </div>
+
+        <!-- 3. Support -->
+        <div class="footer-box">
+            <h4>Support</h4>
+            <a href="#">Help Center</a>
+            <a href="#">FAQs</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Privacy Policy</a>
+        </div>
+
+        <!-- 4. Contact -->
+        <div class="footer-box">
+            <h4>Contact Us</h4>
+            <p>Email: support@trustbus.com</p>
+            <p>Phone: +20 100 000 0000</p>
+            <p>Location: Egypt</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 TrustBus - All Rights Reserved</p>
+    </div>
+</footer>
+    <script src="js/Drivers.js"></script>
+</body>
+</html>

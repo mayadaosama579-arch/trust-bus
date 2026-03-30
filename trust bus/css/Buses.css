@@ -1,0 +1,407 @@
+/* =========================== ROOT =========================== */
+:root {
+    --beige: #c0c0c0;
+    --burgundy: #A8012F;
+    --white: #ffffff;
+    --dark-bg: #121212;
+    --dark-card: #1e1e1e;
+    --dark-text: #ddd;
+}
+
+/* =========================== RESET =========================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    padding-top: 80px; /* space for fixed header */
+    background: var(--white);
+    color: #333;
+}
+
+/* =========================== HEADER =========================== */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(255,255,255,0.85);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    z-index: 1000;
+    transition: 0.3s;
+}
+
+header.scrolled {
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-size: 1.7rem;
+    font-weight: bold;
+    color: var(--burgundy);
+}
+
+/* NAV */
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    position: relative;
+    color: var(--dark);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    left: 0;
+    bottom: -5px;
+    background: var(--burgundy);
+    transition: 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* CONTROLS */
+.header-controls {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#langBtn,
+#darkBtn {
+    background: #f3f3f3;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* AUTH */
+.auth-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.sign-in {
+    background: transparent;
+    border: 1px solid var(--burgundy);
+    color: var(--burgundy);
+    padding: 6px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.sign-in:hover {
+    background: var(--burgundy);
+    color: white;
+}
+
+.sign-out {
+    background: var(--burgundy);
+    color: white;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(159,21,65,0.4);
+}
+
+.sign-out:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(159,21,65,0.6);
+}
+
+/* MENU BUTTON */
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* ================= SEARCH BAR ================= */
+.search-bar {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.search-bar input,
+.search-bar select {
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    min-width: 150px;
+}
+
+.search-bar button {
+    padding: 10px 20px;
+    border: none;
+    background: var(--burgundy);
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.search-bar button:hover {
+    background: #7b1e3b;
+}
+
+/* Dark Mode */
+.dark .search-bar input,
+.dark .search-bar select {
+    background: #333;
+    color: white;
+    border: 1px solid #555;
+}
+
+/* MOBILE MENU BUTTON */
+.menu-btn {
+    display: none;
+    font-size: 25px;
+    background: none;
+    border: none;
+    color: var(--white);
+    cursor: pointer;
+}
+
+/* =========================== Buses Section =========================== */
+.buses-section {
+    padding: 120px 20px 60px;
+    min-height: 100vh;
+    text-align: center;
+    background: #f5f5f5;
+}
+
+.section-title {
+    font-size: 2rem;
+    color: var(--burgundy);
+    margin-bottom: 30px;
+}
+
+.buses-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.bus-card {
+    background: var(--white);
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    padding: 20px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.bus-card img {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.bus-card h3 {
+    color: var(--burgundy);
+    margin-bottom: 10px;
+}
+
+.bus-card p {
+    margin-bottom: 10px;
+}
+
+.bus-card button {
+    padding: 10px;
+    border: none;
+    background: var(--burgundy);
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.bus-card button:hover {
+    background: #7b1e3b;
+}
+
+.bus-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+/* =========================== Modal =========================== */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.7);
+}
+
+.modal-content {
+    background: var(--white);
+    margin: 10% auto;
+    padding: 30px;
+    border-radius: 20px;
+    max-width: 500px;
+    text-align: left;
+    position: relative;
+}
+
+.modal-content h2 {
+    color: var(--burgundy);
+    margin-bottom: 15px;
+}
+
+.close-btn {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* =========================== Footer =========================== */
+footer {
+    background: #6e0f2c;
+    color: #fff;
+    margin-top: 60px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    padding: 60px 20px;
+}
+
+
+.footer-box h3,
+.footer-box h4 {
+    margin-bottom: 15px;
+}
+
+
+.footer-box p {
+    color: #ddd;
+    line-height: 1.6;
+}
+
+
+.footer-box a {
+    display: block;
+    color: #ccc;
+    text-decoration: none;
+    margin-bottom: 8px;
+    transition: 0.3s;
+}
+
+.footer-box a:hover {
+    color: #fff;
+    padding-left: 5px;
+}
+
+
+.social-icons {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+}
+
+.social-icons a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 35px;
+    background: #ffffff20;
+    border-radius: 50%;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    background: white;
+    color: var(--burgundy);
+}
+
+
+.footer-bottom {
+    text-align: center;
+    padding: 15px;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    font-size: 0.9rem;
+}
+/* =========================== Dark Mode =========================== */
+.dark {
+    background: var(--dark-bg);
+    color: var(--dark-text);
+}
+
+.dark header {
+    background: #1e1e1e;
+}
+
+.dark nav a {
+    color: var(--dark-text);
+}
+
+.dark nav a:hover {
+    background: var(--white);
+    color: black;
+}
+
+.dark .bus-card {
+    background: var(--dark-card);
+    color: var(--dark-text);
+}
+
+.dark .modal-content {
+    background: var(--dark-card);
+    color: var(--dark-text);
+}
+
+/* =========================== Responsive =========================== */
+@media (max-width: 768px) {
+    .buses-container {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        position: absolute;
+        top: 70px;
+        right: -100%;
+        background: var(--burgundy);
+        flex-direction: column;
+        width: 200px;
+        padding: 20px;
+        transition: 0.3s;
+    }
+
+    nav.active {
+        right: 0;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+}

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>trust-bus</title>
+    <!-----------------css link---------------------------->
+    <link rel="stylesheet" href="css/Buses.css">
+    <!-- ICONS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!--------Header----------->
+    <header>
+        <div class="logo">🚍 TrustBus</div>
+
+        <nav id="navMenu">
+            <a href="home.html">Home</a>
+            <a href="follow.html">Follow</a>
+            <a href="Buses.html">Buses</a>
+            <a href="Drivers.html">Drivers</a>
+            <a href="Book.html">Book</a>
+        </nav>
+
+        <div class="header-controls">
+    <button id="langBtn">EN</button>
+    <button id="darkBtn">🌙</button>
+
+    <div class="auth-buttons">
+        <button class="sign-in">Sign In</button>
+        <button class="sign-out">Sign Out</button>
+    </div>
+</div>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+    </header>
+    <!----------Hero------------------>
+    <section class="buses-section">
+    <h1 class="section-title">Available Buses</h1>
+    <div class="search-bar">
+    <input type="text" id="fromCity" placeholder="From">
+    <input type="text" id="toCity" placeholder="To">
+    <input title="inpt" type="date" id="date">
+    <select title="sele" id="busType">
+        <option value="">All Types</option>
+        <option value="Luxury">Luxury</option>
+        <option value="Mini">Mini</option>
+        <option value="VIP">VIP</option>
+    </select>
+    <button id="searchBtn">Search</button>
+</div>
+    <div class="buses-container">
+        <div class="bus-card">
+            <img src="images/istockphoto-474691228-612x612.webp" alt="Bus 1">
+            <h3>Luxury Bus</h3>
+            <p>Seats: 40 | AC | Wi-Fi</p>
+            <p>Price: $25</p>
+            <button class="details-btn">Details</button>
+        </div>
+
+        <div class="bus-card">
+            <img src="images/istockphoto-475374287-612x612.webp" alt="Bus 2">
+            <h3>Mini Bus</h3>
+            <p>Seats: 20 | AC</p>
+            <p>Price: $15</p>
+            <button class="details-btn">Details</button>
+        </div>
+
+        <div class="bus-card">
+            <img src="images/istockphoto-640268028-612x612.webp" alt="Bus 3">
+            <h3>VIP Bus</h3>
+            <p>Seats: 50 | AC | Wi-Fi | Snacks</p>
+            <p>Price: $40</p>
+            <button class="details-btn">Details</button>
+        </div>
+
+        <div class="bus-card">
+            <img src="images/istockphoto-642061274-612x612.webp" alt="Bus 2">
+            <h3>Mini Bus</h3>
+            <p>Seats: 20 | AC</p>
+            <p>Price: $15</p>
+            <button class="details-btn">Details</button>
+        </div>
+
+        <div class="bus-card">
+            <img src="images/photo-1671715448361-696135504295.avif" alt="Bus 2">
+            <h3>Mini Bus</h3>
+            <p>Seats: 20 | AC</p>
+            <p>Price: $15</p>
+            <button class="details-btn">Details</button>
+        </div>
+    </div>
+</section>
+
+<!-- Modal -->
+<div class="modal" id="busModal">
+    <div class="modal-content">
+        <span class="close-btn">&times;</span>
+        <h2 id="modalTitle"></h2>
+        <p id="modalDetails"></p>
+        <p id="modalPrice"></p>
+    </div>
+</div>
+
+<!----------------Footer----------------------->
+    <footer>
+    <div class="container footer-content">
+
+        <!-- 1. About -->
+        <div class="footer-box">
+            <h3>🚍 TrustBus</h3>
+            <p>
+                Your trusted platform for booking microbus trips easily,
+                safely, and comfortably across Egypt.
+            </p>
+
+            <div class="social-icons">
+                <a href="#">🌐</a>
+                <a href="#">📘</a>
+                <a href="#">🐦</a>
+                <a href="#">💼</a>
+            </div>
+        </div>
+
+        <!-- 2. Quick Links -->
+        <div class="footer-box">
+            <h4>Quick Links</h4>
+            <a href="home.html">Home</a>
+            <a href="Book.html">Buses</a>
+            <a href="Drivers.html">Drivers</a>
+            <a href="Book.html">Book</a>
+        </div>
+
+        <!-- 3. Support -->
+        <div class="footer-box">
+            <h4>Support</h4>
+            <a href="#">Help Center</a>
+            <a href="#">FAQs</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Privacy Policy</a>
+        </div>
+
+        <!-- 4. Contact -->
+        <div class="footer-box">
+            <h4>Contact Us</h4>
+            <p>Email: support@trustbus.com</p>
+            <p>Phone: +20 100 000 0000</p>
+            <p>Location: Egypt</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 TrustBus - All Rights Reserved</p>
+    </div>
+</footer>
+    <script src="js/Buses.js"></script>
+</body>
+</html>

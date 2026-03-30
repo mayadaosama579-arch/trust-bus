@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>trust-bus</title>
+    <!-----------------css link---------------------------->
+    <link rel="stylesheet" href="css/Book.css">
+    <!-- ICONS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!------header--------->
+    <header>
+        <div class="logo">🚍 TrustBus</div>
+
+        <nav id="navMenu">
+            <a href="home.html">Home</a>
+            <a href="follow.html">Follow</a>
+            <a href="Buses.html">Buses</a>
+            <a href="Drivers.html">Drivers</a>
+            <a href="Book.html">Book</a>
+        </nav>
+
+        <div class="header-controls">
+    <button id="langBtn">EN</button>
+    <button id="darkBtn">🌙</button>
+
+    <div class="auth-buttons">
+        <button class="sign-in">Sign In</button>
+        <button class="sign-out">Sign Out</button>
+    </div>
+</div>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+    </header>
+<!------hero------->
+    <section class="book-section">
+
+<div class="book-container">
+
+<h1>Book Your Trip 🚍</h1>
+
+<form id="bookingForm">
+
+<div class="row">
+<input type="text" placeholder="From" required>
+<input type="text" placeholder="To" required>
+</div>
+
+<div class="row">
+<input title="inpt" type="date" required>
+
+<select title="sele"  id="busType">
+<option value="">Select Bus</option>
+<option value="25">Luxury Bus ($25)</option>
+<option value="15">Mini Bus ($15)</option>
+<option value="40">VIP Bus ($40)</option>
+</select>
+</div>
+
+<div class="row">
+<select title="sele"  >
+<option>Select Driver</option>
+<option>Ahmed Ali</option>
+<option>Mohamed Samy</option>
+</select>
+</div>
+
+<!-- 💺 SEATS -->
+<h3>Select Seats</h3>
+<div class="seats" id="seatsContainer"></div>
+
+<p class="total">Total Price: $<span id="totalPrice">0</span></p>
+
+<button type="submit">Confirm Booking</button>
+
+</form>
+
+<p id="successMsg"></p>
+
+</div>
+</section>
+
+    <!----------------Footer----------------------->
+    <footer>
+    <div class="container footer-content">
+
+        <!-- 1. About -->
+        <div class="footer-box">
+            <h3>🚍 TrustBus</h3>
+            <p>
+                Your trusted platform for booking microbus trips easily,
+                safely, and comfortably across Egypt.
+            </p>
+
+            <div class="social-icons">
+                <a href="#">🌐</a>
+                <a href="#">📘</a>
+                <a href="#">🐦</a>
+                <a href="#">💼</a>
+            </div>
+        </div>
+
+        <!-- 2. Quick Links -->
+        <div class="footer-box">
+            <h4>Quick Links</h4>
+            <a href="home.html">Home</a>
+            <a href="Book.html">Buses</a>
+            <a href="Drivers.html">Drivers</a>
+            <a href="Book.html">Book</a>
+        </div>
+
+        <!-- 3. Support -->
+        <div class="footer-box">
+            <h4>Support</h4>
+            <a href="#">Help Center</a>
+            <a href="#">FAQs</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Privacy Policy</a>
+        </div>
+
+        <!-- 4. Contact -->
+        <div class="footer-box">
+            <h4>Contact Us</h4>
+            <p>Email: support@trustbus.com</p>
+            <p>Phone: +20 100 000 0000</p>
+            <p>Location: Egypt</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 TrustBus - All Rights Reserved</p>
+    </div>
+</footer>
+    <script src="js/Book.js"></script>
+</body>
+</html>
